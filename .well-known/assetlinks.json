@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.mystery_master",
+      "sha256_cert_fingerprints": [
+        "73:EF:12:FD:5D:D3:E1:8E:73:BC:73:26:38:88:07:2F:26:9A:8C:70:53:40:6C:AF:4A:9C:A1:49:0A:2B:79:A2"
+      ]
+    }
+  }
+]
